@@ -2,6 +2,10 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
+  <!-- Segurança (GitHub Pages não aceita headers): só carrega coisa do próprio site. Os dois scripts da página
+       entram por hash: se mudar o texto deles, recalcular o sha256 aqui. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aAXJ2NXdtUXWcXRUo4ohjyu5mNZLaibaxBDzaeKTg5Y=' 'sha256-jbugNmPtPNQNwDO3OcaoFVx2a32+5FMJjiLZWfuUuf0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Satie Hirashima · Consultoria em gestão para restaurantes em Maringá</title>
   <meta name="description" content="Satie Hirashima, consultora de gestão em food service. Processos, pessoas, custos e cardápio para restaurantes, cafeterias, padarias e delivery.">
@@ -28,7 +32,7 @@
 </head>
 <body>
   <!-- abertura: o nome se desenha no azul da MODO 360° e a cortina sobe (uma vez por sessão; js/motion/abertura.js) -->
-  <div class="abertura" aria-hidden="true" data-abertura data-analista-abertura="0.5,1.2,2.0">
+  <div class="abertura" aria-hidden="true" data-abertura>
     <svg class="abertura__nome" viewBox="0 0 640 90"><text x="320" y="64" text-anchor="middle">Satie Hirashima</text></svg>
     <p class="abertura__sub">MODO 360° · Gestão &amp; Performance</p>
   </div>
@@ -406,7 +410,7 @@
 
       <div class="conteudo rodape__pe">
         <p>© 2026 Satie Hirashima · MODO 360°</p>
-        <p>Maringá · PR</p>
+        <p>Sem cookies e sem rastreamento</p>
         <a class="rodape__topo" href="#inicio">Voltar ao topo</a>
       </div>
     </div>
